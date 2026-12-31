@@ -1,11 +1,11 @@
 module github.com/junioryono/Riot-API-Golang
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/barkimedes/go-deepcopy v0.0.0-20220514131651-17c30cfc62df
 	github.com/stretchr/testify v1.9.0
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 )
 
 require (
